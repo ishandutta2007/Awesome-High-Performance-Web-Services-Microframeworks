@@ -67,7 +67,7 @@ Commercial managed serverless platforms, edge compute execution environments, an
 
 ## 🛠️ Open-Source Equivalents & Tools
 
-Free and open-source software (FOSS) microframeworks, high-throughput HTTP engines, edge runtimes, and self-hosted PaaS/serverless platforms. **Each category is sorted in descending order by repository star count.**
+Free and open-source software (FOSS) microframeworks, high-throughput HTTP engines, edge runtimes, and self-hosted PaaS/serverless platforms. **Each category is sorted in descending order by repository Stars_Count.**
 
 ### 🦀 Rust & C++ Ultra-Fast Web Frameworks
 
@@ -130,7 +130,7 @@ Contributions, benchmark updates, and new framework recommendations are warmly w
 
 1. 🍴 Fork the repository.
 2. 🌿 Create your feature branch (`git checkout -b feature/amazing-microframework`).
-3. 📝 Add your project under the appropriate category with exact GitHub star badge, link to stargazers, and concise technical description.
+3. 📝 Add your project under the appropriate category with exact GitHub Stars_Badge, link to stargazers, and concise technical description.
 4. 🚀 Commit your changes (`git commit -m 'Add AmazingFramework'`).
 5. 📤 Push to the branch (`git push origin feature/amazing-microframework`).
 6. 🎯 Open a Pull Request.
